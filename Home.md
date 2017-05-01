@@ -52,7 +52,7 @@ User Documentation
     -   [[Chad Revitalized 2015 with PVSDs]]
 -   [[Kenya Model]]
 -   Thailand Models
-    -   [[Thailand Model]]
+    -   [[Thailand Model|Thailand]]
     -   [[Thailand VMI Model]]
 -   [[TinyTest Model]]
 

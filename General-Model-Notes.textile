@@ -1,5 +1,5 @@
-h1. General Model Notes\
-\
+h1. General Model Notes
+
 h2. INITIAL (GENERAL) MODEL ASSUMPTIONS & LOGIC 
 
 # The unit of time used is 1 day.

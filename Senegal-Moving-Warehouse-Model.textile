@@ -1,0 +1,189 @@
+h1. Senegal Moving Warehouse Model\
+\
+h2. Population\	
+
+* Senegal population data was derived from a series of questionnaires provided by PATH, which sampled across a variety of clinics in Saint-Louis region: the regional store, the district store and the clinics within the region.
+* Senegal experiences a 2.532% growth rate (according to the "2012 CIA World Fact Book entry":https://www.cia.gov/library/publications/the-world-factbook/geos/sg.html).\
+\
+h2. Vaccine data
+
+|_. Batch |_. Name |_. Abbreviation |_. Vaccine presentation |_. Method of administration |_. Doses per vial |_. Packed vol/dose (cc) of vaccine |_. Packed vol/dose(cc) of diluent |_. Doses/person |
+| Baseline | S_Tuberculosis | BCG | Freeze Dried | ID | 20 | 2.6 | 1 | 1 | 
+| | S_DTP_HB_HIB | DTPHBHIB | Freeze Dried | | 1 | 12.9 | 0 | 3 |
+| | S_Oral Polio | OPV | Liquid | Oral | 10 | 0.97 | 0 | 4 |
+| | S_Measles | M | Freeze dried | ID | 10 | 2.46 | 4 | 1 |
+| | S_Yellow Fever | YF | Freeze Dried | IM | 10 | 1.4 | 3 | 1 |
+| | S_Tetanus_Toxoid | TT | Liquid | IM | 10 | 2.1 | 0 | 2 |
+| Introductory Vaccines | S_MenAfriVac | MAV | Freeze Dried | IM | 10 | 2.6 | 2.6 | 1 |\
+\
+h2. Transport data
+
+
+It appears that S_other2 is the only truck type that requires 2 trucks to function. All other truck types require 1 truck.
+
+|_. Name |_. CoolVolumeCC |_. Storage |_. Notes |
+| S_PajeroandWengle_pickuptruck | 0 | 5*S_CB_RCW25CF+2*S_VC_Blowkings+4*S_CB_CBXW001 | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_ToyotaHiluxandNissan_truck | 0 | 2*S_CB_Ifacredo+S_VC_Ifacredo | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_ToyotaandNissan_pickuptruck | 0 | S_CB+5*S_VC | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_ToyotaHiluxL200andIsuzu_truck_MotorbikeYamaha195 | 0 | 3*S_CB_Ifacredo | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_Toyotapickuptruck | 0 | 3*S_CB_Giostyle | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_MotorbikeYamaha1 | 0 | S_VC_Ifacredo_small+S_VC_Electrolux | Source: Senegal cost model_phase II_ 25Oct2011.xlsx | 
+| S_MotorbikeYamaha2 | 0 | S_VC_Ifacredo_small | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_Motorbike | 0 | 3*S_VC_Portevaccine | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_other1 | 0 | S_VC_PortvaccineRC2+S_VC_Giostyleportevaccine | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_other2 | 0 | 4*S_VC_Portevaccine | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_other3 | 0 | S_CB_Giostyle+2*S_VC | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_other4 | 0 | 2*S_VC_Giostyle+S_VC_BlowKing | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_other5 | 0 | 2*S_VC_BlowKing | Source: Senegal cost model_phase II_ 25Oct2011.xlsx |
+| S_Nationaldelivery | 3570000 |  | Source: Rented Truck (PNA) |
+| S_mw_SL1 | 0 | 2*S_CB_RCW430_WO | Source: Emmanuel email April 2012 |
+| S_mw_SL2 | 0 | 2*S_CB_RCW430_WO | Source: Emmanuel email April 2012 |
+| S_mw_Dagana | 0 | S_BigBox | Source: Emmanuel email April 2012 |
+| S_mw_pete | 0 | S_BigBox+2*S_CB_RCW430_WO | Source: Emmanuel email April 2012 |
+| S_mw_Podor | 0 | 3*S_CB_RCW430_WO | Source: Emmanuel email April 2012 |
+| S_mw_RT | 0 | S_BigBox + S_CB_RCW430_WO | Source: Emmanuel email April 2012 |
+| S_mw_BigTruck | 0 | 2*S_BigBox+6*S_CB_RCW430_WO | Shawn Made up, contains all devices currently owned by PRA |\
+\
+h2. Cold storage data\	
+
+* Communication with in-country PATH collaborators suggested that most health posts have an RCW50 refrigerator.
+** Also, as a part of PATH’s intervention and analysis, 15 Sundanzer refrigerators were added to various locations.
+* Storage devices located at the Central and Regional levels were reported on the data collection forms which PATH distributed and collected.
+* Vaccine carriers and cold boxes were assigned to the routes which listed them in the data collection sheet for the baseline.
+* The moving warehouse scenario utilized two types of moving trucks.
+** These trucks held some combination of the cold box RCW4/30 and the “Big Box” based on the information obtained by PATH’s in-country contact Emmaunel Coer.
+* The Big Box can only hold vaccines for approx. 2.5 days.
+** So for longer axes (such as the ones that last 5 days), a modified RCW box that has a net capacity of 4 L needs to be used; 6 of these can fit into the small truck.
+* Refer to Annex 1 to see the full cold storage list.\
+\
+h2. Transport data\	
+
+* Transportation data was collected from the PATH questionnaires for the Saint-Louis region.
+** Transportation was listed as being tied to a particular route in Saint-Louis.\
+\
+h2. Routes data
+
+* Structure of the current supply chain for St. Louis region is Central → Regional → District → Health Post.
+** All explicit routes appear to be on a varpush shipment schedule.
+*** Ship interval for Central→Regional: 84 days (3 months) – ship latency = 1 day.
+*** Ship interval for Regional→District: 56 days (2 months) – ship latency = 9 days.
+*** Ship interval for District→IHC: 28 days (1 month) – ship latency = 16 days.
+** All other regions, districts and health posts in Senegal are referred to as catchment areas (see below).
+
+* “Axes” are the shipping loops going between the Regional and the District store utilized by the moving warehouses – these axes are:
+** Saint Louis Loop 1 (StLouisLoop1)
+** Saint Louis Loop 2 (StLouisLoop2)
+** Dagana Loop (DaganaLoop)
+** Pété Loop (PeteLoop)
+** Podor Loop (PodorLoop)
+** Richard-Toll Loop (RTLoop)
+*** As of SVN r836, routes that were not explicitly mentioned in the routes file were serviced by implicit pull routes.
+
+* Structure of the supply chain utilizing the mobile warehouse.
+** To alleviate storage bottlenecks at the National and Regional levels, the  following implements were added to both scenarios:
+*** The national store orders vaccines 4 times a year rather than twice.
+*** The Regional store gets an additional 6 TCW 1152 fridges.
+*** The National ships vaccines to the Regional store 8 times a year rather than 4.
+
+h3. Moving Warehouse loops with distances
+
+|_. Vehicle used |_. Name |_. Who travels on the team |_. District to visit |_. Duration   |_. Health Post |_. Round trip distance for this trip |_. Notes |_. Cold chain equipped/used |
+| Truck - Camion |_. MWH 1  | Conveyer +  Driver and EPI District Supervisor | Saint Louis (they do it together) | 2 days | 10 | 70  | This AXE 1 | 1 vaccines Cold Box ( RCW 4/30) |
+| Pick-up |_. MW2 | Conveyer +  Drivers and EPI District Supervisor | Saint Louis (they do it together) | 2 days | 10 | 207  | Not that the Pick Up visit at the same time two health post of Richard Toll which are nearest St Louis and very far from Richard Toll district. These two health post are Ngnith and Niasséne | 1 vaccines Cold Box ( RCW 4/30) |
+|  |  |  |  |  |  |   | This is Axe 2 and axe 3 | |  
+| Truck - Camion |_. MWH 1 | Conveyer +  Drivers and EPI District Supervisor | DAGANA | 3 days | 12 |                 483  |   | 1 big box  |
+| Truck - Camion |_. MWH 1 | Conveyer +  Drivers and EPI District Supervisor | Pété  | 5 days | 26 |              1,054  |   | 1 big box and 2 cold box ( RCW 4/30) and 1 cold box to keep some water packs. |
+| Pick up |_. MWH 2 | Conveyer +  Drivers and EPI District Supervisor | Podor | 5 days | 25 |              1,044  |   | 3 cold box ( RCW 4/30) for vaccines and 1 cold box to keep some water packs. |
+| Pick up |_. MWH 2 | Conveyer +  Drivers and EPI District Supervisor | Richard Toll | 5 days | 18 |                 366  | Ngnith and Niasséne health posts are closer to Saint Louis than Richard Toll and so deliveries are done on the Saint Louis route.  | 3 cold box ( RCW 4/30) for vaccines and 1 cold box to keep some water packs. |\
+\
+h2. Levels / Locations
+
+* Total number of locations: 
+** Central – 1 
+*** Central Vaccine Store [located in Dakar, Senegal]
+** Regional – 2 
+*** Regions_catch and Saint Louis Region
+** District – 6 
+*** Richard Toll District, Dagana District, Podor District, Saint Louis District, Pete District
+** Health Posts – 12 in original model, 98 in full mobile warehouse model
+*** RT District: Ndiattene, Taouey, Richard_Toll_HP_Catch [17 in MW model]
+*** Dagana District: Diagle, Santhiaba, Daga_HP_Catch [13 in MW model]
+*** Pete District: 25 in MW model
+*** Podor: Podor_HP_Catch [27 in MW model]
+*** Saint-Louis District: Saint_Louis_HP_Catch [16 in MW model]\
+\
+h2. Geocoordinates
+
+For most locations in Senegal, we did not have the exact street address of each location, but only the town names in which they were located. We checked coordinates using the locations we were given for the higher supply chain levels.\
+\
+h3. Decision Hierarchy
+
+# We searched out the town name on GeoNames and Google Maps and confirmed that these locations were in the same region/district as what we would expect (i.e., in the same district, in a populated location).
+# If a coordinate was found, then we listed latitude and longitude coordinates for that location (in decimal format).
+# If the coordinate could not be found, we did not include the coordinate in our listings.
+
+Often, the names given in the inventory were a mixture of Anglophone and Francophone names. Therefore, we often looked at alternative names, combined with fuzzy searching, in GeoNames to figure out if the locations that we had matched those on the maps.
+
+When we looked up distance, we used straight-line (great-circle) distances. Judgment calls were made for distances on some locations. Spot-checking was also done for locations with GoogleMaps.
+
+For the distances which were extremely far, we spot-checked and reconsidered them. Nonetheless, we would eventually use average distances. We created an imputation algorithm, which would search out the average distances between an upper level and all its supply chain recipients, and flag the locations listed which were more than three standard deviations away from their respective upper levels.\
+\
+h2. Ordering Policy\	
+
+* 25% ordering buffer, per WHO Guidelines
+
+h3. Costing Estimates\
+\
+h2. Per diem rules
+
+A per diem is applied to a trip, for all people involved, only if that trip takes over a day (~8 hours of travel time). 
+
+For any region-to-district trips, per diems are applied to trips leaving the National Store, heading to all districts except for Saint-Louis. For any trip within the Saint-Louis region, no per diem is applied.\
+\
+h3. Moving Warehouse:
+
+| _Per diems_ |
+|  |_. No. of workers travelling on trip |_. Per diem per person |_. No. of days of travel |_. No. of trips per year |_. No. of facilities paying per diems |_. Total per diem costs |_. Total by tier |
+|_. National level | 0 | | | | | | \	 \	 
+|_. PRA - Saint Louis | 2.33 | $30.00 | 16 | 12 | 1 | $13,440 | $13,440 |
+|_. Districts (n=5) | | | | 0 | 1 | $0 | $0 |
+|_. Health posts (n=101) | | | | 0 | | $0 | | 
+| | | | | 0 | | $0 | $0 |\
+\
+h2. Transport Assumptions 
+
+|_. Fuel efficiency |_. km / liter |
+| 4WD | 6.67 |
+| Motor cycle | 20.00 |\
+\
+h2. Vehicles\	 \	
+
+|_. Type |_. Price |_. Economic life (km) |_. Depreciation per km  |_. Distance travelled for one calender year |_. Annual fuel costs |_. Annual maintenance costs |_. Operating costs per km excluding depreciation |_. Operating costs per km including depreciation |
+| Truck | $36,154 |           200,000  | 0.18 |            19,284  |         5,554  |              555  | 0.32 | 0.50 |
+| Pickup | $25,000 |           200,000  | 0.13 |            19,404  |         4,657  |              466  | 0.26 | 0.39 |
+| | | | | _These are place holders based on estimates from PRA._ | | |
+
+Moving Warehouse:
+
+[diagram here]\
+\
+h2. Building Assumptions
+
+Building costs were only institutionalized at the national level.
+
+|_. Buildings |_. Value of the building |_. Annualization factor |_. Depreciation per year |
+| _National level_ | 41,616 | 17 | $2,389.94 |\
+\
+h2. Labor Assumptions\
+\
+h3. Moving Warehouse: 
+
+[diagram here]
+ 
+** _Siddy says supervisors spend 20-25 percent of time on logistics supervision now.  But Dr. Gueye from PRA says that district supervisors join trips every third trip. However, I (Carol) reduced extra labor time of other staff._\
+\
+h2. Storage Assumptions
+
+|_. Energy prices |
+| Fuel price per liter (2010)| $ 1.60 | 
+| Electricity price per kwh | $ 0.31 |

@@ -57,8 +57,8 @@ h3. Shipping Patterns
 | askingpush     | moving warehouse | fixed       | variable          | supplier        |
 | pull           |              | variable        | variable          | supplier        |
 | demandfetch    |              | variable        | variable          | first client    |
-| [[dropandcollect]] | outreach     | fixed       | variable          | supplier        |  
-| attached       | attached clinic | none         | variable          | no truck        |        
+| [[dropandcollect]] | outreach     | fixed       | variable          | supplier        |
+| attached       | attached clinic | none         | variable          | no truck        |
 
 h3. Vaccines
 

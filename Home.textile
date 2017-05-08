@@ -1,7 +1,5 @@
 h1. Wiki
 
-{{>toc}}
-
 h2. [[HERMES Source Code Repositories]]
 
 Revisions of the hermes source code were originally tracked solely in a subversion repository (@vmirep_on_hemes@).  The project began the transition to git on 10/19/2015.
@@ -59,7 +57,7 @@ h3. Shipping Patterns
 | askingpush     | moving warehouse | fixed       | variable          | supplier        |
 | pull           |              | variable        | variable          | supplier        |
 | demandfetch    |              | variable        | variable          | first client    |
-| [[dropandcollect]] | outreach     | fixed           | variable          | supplier        |  
+| [[dropandcollect]] | outreach     | fixed       | variable          | supplier        |  
 | attached       | attached clinic | none         | variable          | no truck        |        
 
 h3. Vaccines
